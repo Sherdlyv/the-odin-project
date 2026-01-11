@@ -1,0 +1,15 @@
+2026-01-06 20:07:37.944 [info] update#setState idle
+2026-01-06 20:08:08.253 [info] update#setState checking for updates
+2026-01-06 20:08:08.257 [info] update#setState idle
+2026-01-06 20:16:51.431 [error] Blocked vscode-webview request vscode-webview://0qkm4t91dhjngnmbbo21e43knct42gldi3l9ngrud8ovrc17btn6/index.html?id=433be46e-3ed4-4d20-a5f0-2a67da496c24&parentId=2&origin=433be46e-3ed4-4d20-a5f0-2a67da496c24&swVersion=4&extensionId=&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app&disableServiceWorker=true
+2026-01-06 20:26:26.537 [info] Extension host with pid 4571 exited with code: 0, signal: unknown.
+2026-01-06 20:26:27.563 [error] Extension host with pid 4571 still exists, forcefully killing it...
+2026-01-06 21:08:08.381 [info] update#setState checking for updates
+2026-01-06 21:08:08.409 [info] update#setState idle
+2026-01-06 21:19:20.807 [warning] No ptyHost heartbeat after 6 seconds
+2026-01-06 22:08:08.549 [info] update#setState checking for updates
+2026-01-06 22:08:09.413 [info] update#setState idle
+2026-01-06 23:08:08.969 [info] update#setState checking for updates
+2026-01-06 23:08:08.978 [info] update#setState idle
+2026-01-07 00:08:08.974 [info] update#setState checking for updates
+2026-01-07 00:08:08.981 [info] update#setState idle

@@ -1,0 +1,20 @@
+2026-01-10 21:04:28.967 [info] GitLens v17.8.1 activating in Visual Studio Code (1.107.1) on the desktop; mode=production, language='en', logLevel='warn', defaultDateLocale='null' (vscode|238dd0c58b9561e383b7b7efa1106d3ef4d6d9ec0c22d785934e3efef674365f|610403b5-4b4a-4ed3-a055-0db63a3922731768097000160)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2026-01-10 21:04:28.967 [info] [2026-01-11 02:04:27.363] [GIT    *924ms] [/home/verne/the_odin_project] git rev-parse --show-toplevel [*924ms] (slow)
+
+2026-01-10 21:04:28.967 [info] [2026-01-11 02:04:28.271] [GIT    *526ms] [/home/verne/the_odin_project] git remote -v [*526ms] (slow)
+[2026-01-11 02:04:28.482] [GIT    *673ms] [/home/verne/the_odin_project] git ls-files -- index.html [*673ms] (slow)
+
+2026-01-10 21:04:30.507 [info] [2026-01-11 02:04:30.136] [GIT   *2409ms] [/home/verne/the_odin_project] git rev-list --max-parents=0 HEAD -- [*2409ms] (slow)
+
+2026-01-10 21:04:38.363 [info] [2026-01-11 02:04:37.862] [            3] ProductConfigProvider.load 
+FetchError: request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+[2026-01-11 02:04:37.862] [            3] ProductConfigProvider.load 
+FetchError: request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+[2026-01-11 02:04:37.947] Failed to delete CLI proxy README: EntryNotFound (FileSystemError): Unable to delete nonexistent file 'vscode-userdata:/home/verne/.config/Code/User/globalStorage/eamodio.gitlens/README.md'
+[2026-01-11 02:04:37.957] node:internal/deps/undici/undici:14900:13 — Failed to auto-install CLI: fetch failed
+TypeError: fetch failed
+[2026-01-11 02:04:37.957] GkCliIntegrationProvider.setupMCPCore — Error during MCP installation: Error: Failed to install core
+Error: Failed to install core
+

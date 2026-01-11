@@ -1,0 +1,23 @@
+2026-01-10 21:03:20.769 [warning] Creation of workbench contribution 'workbench.contrib.notebook' took 25ms.
+2026-01-10 21:03:21.113 [warning] Creation of workbench contribution 'workbench.contrib.cellInfoContentProvider' took 26ms.
+2026-01-10 21:03:21.283 [warning] Creation of workbench contribution 'workbench.contrib.complexCustomWorkingCopyEditorHandler' took 115ms.
+2026-01-10 21:03:21.391 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 100ms.
+2026-01-10 21:03:21.666 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 193ms.
+2026-01-10 21:03:21.813 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 54ms.
+2026-01-10 21:03:31.081 [info] Started local extension host with pid 6646.
+2026-01-10 21:03:33.994 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-10 21:03:51.374 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Timed out waiting for authentication provider 'github' to register.
+2026-01-10 21:03:52.157 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-10 21:04:01.356 [info] Extension host (LocalProcess pid: 6646) is unresponsive.
+2026-01-10 21:04:02.969 [info] Extension host (LocalProcess pid: 6646) is responsive.
+2026-01-10 21:04:10.619 [info] Extension host (LocalProcess pid: 6646) is unresponsive.
+2026-01-10 21:04:12.567 [info] Extension host (LocalProcess pid: 6646) is responsive.
+2026-01-10 21:04:15.994 [info] Extension host (LocalProcess pid: 6646) is unresponsive.
+2026-01-10 21:04:21.171 [warning] Creation of workbench contribution 'vs.contrib.inlineCompletionLanguageStatusBarContribution' took 218ms.
+2026-01-10 21:04:24.344 [info] Extension host (LocalProcess pid: 6646) is responsive.
+2026-01-10 21:04:26.219 [info] [perf] Render performance baseline is 456ms
+2026-01-10 21:04:38.922 [error] request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+2026-01-10 21:08:11.927 [info] Extension host (LocalProcess pid: 6646) is unresponsive.
+2026-01-10 21:08:14.581 [info] Extension host (LocalProcess pid: 6646) is responsive.
+2026-01-10 21:08:15.283 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-10 21:08:28.587 [info] UNRESPONSIVE extension host: starting to profile NOW

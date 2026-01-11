@@ -1,0 +1,28 @@
+2026-01-06 20:07:50.891 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-01-06 20:07:52.138 [info] Started local extension host with pid 4571.
+2026-01-06 20:07:52.216 [info] Started initializing default profile extensions in extensions installation folder. file:///home/verne/.vscode/extensions
+2026-01-06 20:07:54.031 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-06 20:07:55.482 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/verne/.vscode/extensions
+2026-01-06 20:07:57.950 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-06 20:08:02.188 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Timed out waiting for authentication provider 'github' to register.
+2026-01-06 20:08:03.760 [info] [perf] Render performance baseline is 380ms
+2026-01-06 20:12:56.440 [error] Failed: Failed to fetch
+    at aZe.I (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1359:33113)
+    at async aZe.G (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1359:29130)
+    at async aZe.G (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1359:30643)
+    at async a (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1359:28005)
+    at async aZe.query (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1359:28293)
+    at async npt.queryGallery (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2511:14748)
+    at async Promise.all (index 0)
+    at async oin.Mc (vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2507:13827)
+    at async vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2507:4483
+2026-01-06 20:16:31.290 [info] Extension host (LocalProcess pid: 4571) is unresponsive.
+2026-01-06 20:16:32.163 [info] Extension host (LocalProcess pid: 4571) is responsive.
+2026-01-06 20:16:35.346 [info] Extension host (LocalProcess pid: 4571) is unresponsive.
+2026-01-06 20:16:39.095 [info] Extension host (LocalProcess pid: 4571) is responsive.
+2026-01-06 20:16:39.097 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-06 20:16:54.505 [info] Extension host (LocalProcess pid: 4571) is unresponsive.
+2026-01-06 20:16:56.279 [info] Extension host (LocalProcess pid: 4571) is responsive.
+2026-01-06 20:16:56.280 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-06 20:16:56.670 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-01-06 20:26:20.721 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage, join.chatSessionStore, join.chatEditingSession
