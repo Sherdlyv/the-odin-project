@@ -1,0 +1,39 @@
+2026-01-11 21:52:33.858 [info] Started local extension host with pid 4592.
+2026-01-11 21:52:39.564 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-11 21:52:42.845 [info] [perf] Render performance baseline is 70ms
+2026-01-11 21:52:47.194 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-11 21:54:24.639 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 198ms.
+2026-01-11 21:54:24.748 [warning] Creation of workbench contribution 'workbench.contrib.chatResolver' took 92ms.
+2026-01-11 21:54:24.823 [warning] Creation of workbench contribution 'chatEditingNotebookFileSystemProviderContribution' took 69ms.
+2026-01-11 21:54:24.866 [warning] Creation of workbench contribution 'workbench.contrib.replacePreviewContentProvider' took 21ms.
+2026-01-11 21:54:24.911 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 21ms.
+2026-01-11 21:54:24.990 [warning] Creation of workbench contribution 'workbench.contrib.editorStatus' took 48ms.
+2026-01-11 21:54:25.018 [warning] Creation of workbench contribution 'workbench.contrib.textMateTokenizationInstantiator' took 25ms.
+2026-01-11 21:54:25.070 [warning] Creation of workbench contribution 'workbench.contrib.notebookChatContribution' took 50ms.
+2026-01-11 21:54:25.109 [warning] Creation of workbench contribution 'workbench.contrib.copilotTitleBarMenuRendering' took 28ms.
+2026-01-11 21:54:25.141 [warning] Creation of workbench contribution 'chat.continueChatInSessionActionRendering' took 30ms.
+2026-01-11 21:54:25.249 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 103ms.
+2026-01-11 21:54:25.313 [warning] Creation of workbench contribution 'workbench.contrib.userDataProfiles' took 28ms.
+2026-01-11 21:54:25.542 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 218ms.
+2026-01-11 21:54:38.540 [info] Started local extension host with pid 4786.
+2026-01-11 21:54:44.120 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-11 21:54:45.592 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-11 21:54:47.450 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Timed out waiting for authentication provider 'github' to register.
+2026-01-11 21:54:54.412 [warning] [DefaultAccount] Attempt 2 to get sessions failed: Timed out waiting for authentication provider 'github' to register.
+2026-01-11 21:55:05.628 [info] [perf] Render performance baseline is 328ms
+2026-01-11 21:55:07.257 [info] Extension host (LocalProcess pid: 4786) is unresponsive.
+2026-01-11 21:55:07.822 [info] Extension host (LocalProcess pid: 4786) is responsive.
+2026-01-11 21:55:08.149 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-11 21:55:09.352 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-01-11 21:57:32.562 [error] Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at vscode-file://vscode-app/snap/code/218/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:576:11184
+2026-01-11 22:05:04.587 [info] Extension host (LocalProcess pid: 4786) is unresponsive.
+2026-01-11 22:05:05.339 [info] Extension host (LocalProcess pid: 4786) is responsive.
+2026-01-11 22:05:05.368 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-11 22:05:22.938 [info] Extension host (LocalProcess pid: 4786) is unresponsive.
+2026-01-11 22:05:22.978 [info] Extension host (LocalProcess pid: 4786) is responsive.
+2026-01-11 22:05:22.979 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-11 22:05:38.122 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-01-13 20:42:10.115 [warning] [lifecycle] onBeforeShutdown is taking a long time, pending operations: veto.backups
+2026-01-13 20:42:13.221 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/verne/html-boilerplate/index.html 
+2026-01-13 20:42:22.065 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage, join.chatSessionStore, join.chatEditingSession, join.workingCopyHistory

@@ -1,0 +1,15 @@
+2026-01-11 21:46:14.618 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 37ms.
+2026-01-11 21:46:14.823 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 50ms.
+2026-01-11 21:46:14.890 [warning] Creation of workbench contribution 'workbench.contrib.localTerminalBackend' took 21ms.
+2026-01-11 21:46:15.009 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 49ms.
+2026-01-11 21:46:15.171 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 75ms.
+2026-01-11 21:46:19.488 [info] Started local extension host with pid 3908.
+2026-01-11 21:46:30.422 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-11 21:46:32.154 [warning] Creation of workbench contribution 'terminal.chatAgentTools' took 196ms.
+2026-01-11 21:46:33.565 [warning] Creation of workbench contribution 'workbench.contrib.dynamicWindowConfiguration' took 137ms.
+2026-01-11 21:46:47.874 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-11 21:46:48.169 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Timed out waiting for authentication provider 'github' to register.
+2026-01-11 21:46:56.662 [info] Extension host (LocalProcess pid: 3908) is unresponsive.
+2026-01-11 21:47:04.706 [info] Extension host (LocalProcess pid: 3908) is responsive.
+2026-01-11 21:47:26.065 [info] [perf] Render performance baseline is 157ms
+2026-01-11 21:51:48.299 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage

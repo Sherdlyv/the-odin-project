@@ -22,4 +22,24 @@
       </metadata>
     </info>
   </bookmark>
+  <bookmark href="file:///home/verne/html-boilerplate" added="2026-01-12T02:53:49.335458Z" modified="2026-01-12T02:54:18.501070Z" visited="2026-01-12T02:53:49.335460Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-01-12T02:54:18.501068Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/verne/html-boilerplate/index.html" added="2026-01-12T02:55:30.249761Z" modified="2026-01-12T02:55:30.249766Z" visited="2026-01-12T02:55:30.249762Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-01-12T02:55:30.249764Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
 </xbel>

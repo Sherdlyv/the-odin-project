@@ -1,0 +1,78 @@
+2026-01-11 21:52:40.528 [info] Extension host with pid 4592 started
+2026-01-11 21:52:40.528 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-11 21:52:41.106 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-11 21:52:42.062 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-11 21:52:43.065 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-11 21:52:43.821 [info] Eager extensions activated
+2026-01-11 21:52:43.878 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:52:44.187 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:52:44.491 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:52:45.311 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:52:45.977 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:52:46.183 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:54:02.194 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-11 21:54:04.183 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2026-01-11 21:54:04.212 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at Object.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:134355)
+	at Hw.<anonymous> (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24779)
+	at Hw.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24875)
+	at Object.dispose (/home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:72:28506)
+	at /home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:782:58420
+	at Array.forEach (<anonymous>)
+	at Object.dispose (/home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:782:58401)
+	at Zi (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+	at xR.b (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15172)
+	at xR.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+	at kK.eb (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12045)
+	at file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-01-11 21:54:04.255 [info] Extension host with pid 4592 exiting with code 0
+2026-01-11 21:54:56.898 [info] Extension host with pid 4786 started
+2026-01-11 21:54:56.898 [info] Skipping acquiring lock for /home/verne/.config/Code/User/workspaceStorage/eb7ff2896333d2b651c347a94116e9d7.
+2026-01-11 21:54:57.693 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-11 21:54:58.212 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-11 21:54:59.380 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-01-11 21:54:59.918 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:00.100 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-11 21:55:00.111 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2026-01-11 21:55:02.430 [info] Eager extensions activated
+2026-01-11 21:55:02.832 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:02.914 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:03.215 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:04.992 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:05.758 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:55:35.098 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-01-11 21:56:57.399 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-11 21:56:57.511 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-11 21:56:57.921 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-13 20:42:16.273 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-13 20:42:38.159 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2026-01-13 20:42:38.323 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at Object.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:134355)
+	at Hw.<anonymous> (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24779)
+	at Hw.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24875)
+	at Object.dispose (/home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:72:28506)
+	at /home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:782:58420
+	at Array.forEach (<anonymous>)
+	at Object.dispose (/home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:782:58401)
+	at Zi (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+	at xR.b (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15172)
+	at xR.dispose (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+	at kK.eb (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12045)
+	at file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///snap/code/218/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-01-13 20:42:39.646 [info] Extension host with pid 4786 exiting with code 0

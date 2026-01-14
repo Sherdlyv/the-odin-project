@@ -7,21 +7,38 @@
         "folders": [
             {
                 "folderUri": "file:///home/verne/the_odin_project"
+            },
+            {
+                "folderUri": "file:///home/verne/html-boilerplate"
             }
         ],
-        "emptyWindows": []
+        "emptyWindows": [
+            {
+                "backupFolder": "1768185954666"
+            },
+            {
+                "backupFolder": "1768185961210"
+            },
+            {
+                "backupFolder": "1768186348875"
+            }
+        ]
     },
     "windowControlHeight": 35,
     "profileAssociations": {
         "workspaces": {
-            "file:///home/verne/the_odin_project": "__default__profile__"
+            "file:///home/verne/the_odin_project": "__default__profile__",
+            "file:///home/verne/html-boilerplate": "__default__profile__"
         },
-        "emptyWindows": {}
+        "emptyWindows": {
+            "1768185954666": "__default__profile__",
+            "1768185961210": "__default__profile__",
+            "1768186348875": "__default__profile__"
+        }
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/verne/the_odin_project",
-            "backupPath": "/home/verne/.config/Code/Backups/fa19aef6dcf7900225bea2f2e413ee6d",
+            "backupPath": "/home/verne/.config/Code/Backups/1768185961210",
             "uiState": {
                 "mode": 0,
                 "x": 66,
@@ -56,18 +73,22 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 35,
             "activityBarWidth": 48,
-            "sideBarWidth": 170,
-            "auxiliaryBarWidth": 300,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
             "statusBarHeight": 22,
             "windowBorder": false
         }
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 170,
-            "auxiliaryBarWidth": 300,
+            "sideBarWidth": 189,
+            "auxiliaryBarWidth": 304,
             "workspaces": {
                 "75ad43f3672e07d0017d4ea92e5f3186": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "eb7ff2896333d2b651c347a94116e9d7": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": true
                 }

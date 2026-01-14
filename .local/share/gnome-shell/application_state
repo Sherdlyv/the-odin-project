@@ -1,9 +1,10 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="org.gnome.Nautilus.desktop" score="14" last-seen="1768101238"/>
-    <application id="firefox_firefox.desktop" score="2578" last-seen="1768101875"/>
-    <application id="org.gnome.Terminal.desktop" score="23240.875" last-seen="1768101825"/>
-    <application id="code_code.desktop" score="202" last-seen="1768097243"/>
+    <application id="org.gnome.Nautilus.desktop" score="7" last-seen="1768186524"/>
+    <application id="firefox_firefox.desktop" score="1353.5" last-seen="1768355214"/>
+    <application id="org.gnome.Terminal.desktop" score="23748.4375" last-seen="1768354921"/>
+    <application id="code_code.desktop" score="194.5" last-seen="1768354956"/>
+    <application id="apport-gtk.desktop" score="0.5" last-seen="1768103152"/>
   </context>
 </application-state>

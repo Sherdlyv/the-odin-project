@@ -1,0 +1,20 @@
+2026-01-11 21:47:01.845 [info] GitLens v17.8.1 activating in Visual Studio Code (1.108.0) on the desktop; mode=production, language='en', logLevel='warn', defaultDateLocale='null' (vscode|238dd0c58b9561e383b7b7efa1106d3ef4d6d9ec0c22d785934e3efef674365f|fefde2b5-c5fc-4b1a-accc-617bc12183061768185974303)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2026-01-11 21:47:49.180 [info] [2026-01-12 02:47:48.679] [            3] ProductConfigProvider.load 
+FetchError: request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+[2026-01-12 02:47:48.679] [            3] ProductConfigProvider.load 
+FetchError: request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+
+2026-01-11 21:49:39.468 [info] [2026-01-12 02:49:24.664] [gate] installCLI has been pending for 120+ seconds (possible deadlock) — prop=$gate$installCLI$[true,"gk-cli-integration",false]
+
+2026-01-11 21:51:24.222 [info] [2026-01-12 02:51:23.719] Failed to delete CLI proxy README: EntryNotFound (FileSystemError): Unable to delete nonexistent file 'vscode-userdata:/home/verne/.config/Code/User/globalStorage/eamodio.gitlens/README.md'
+[2026-01-12 02:51:23.758] GkCliIntegrationProvider.installCLI — Failed to auto-install CLI: Failed to install core: Failed to find core directory in install output: Installing GitKraken core
+install failed: download failed: download failed: download failed: failed to write file: net/http: request canceled (Client.Timeout or context cancellation while reading body)
+
+Error: Failed to install core: Failed to find core directory in install output: Installing GitKraken core
+install failed: download failed: download failed: download failed: failed to write file: net/http: request canceled (Client.Timeout or context cancellation while reading body)
+
+[2026-01-12 02:51:23.761] GkCliIntegrationProvider.setupMCPCore — Error during MCP installation: Error: Failed to install core
+Error: Failed to install core
+

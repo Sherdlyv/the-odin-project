@@ -1,0 +1,30 @@
+2026-01-11 21:47:40.091 [info] [main] Log level: Info
+2026-01-11 21:47:40.091 [info] [main] Validating found git in: "git"
+2026-01-11 21:47:40.091 [info] [main] Using git "2.48.1" from "git"
+2026-01-11 21:47:40.091 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-11 21:47:40.091 [info] > git rev-parse --show-toplevel [405ms]
+2026-01-11 21:47:40.091 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [5248ms]
+2026-01-11 21:47:40.091 [info] [Model][openRepository] Opened repository (path): /home/verne/the_odin_project
+2026-01-11 21:47:40.091 [info] [Model][openRepository] Opened repository (real path): /home/verne/the_odin_project
+2026-01-11 21:47:40.091 [info] [Model][openRepository] Opened repository (kind): submodule
+2026-01-11 21:47:40.091 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-11 21:47:40.091 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-11 21:47:40.091 [info] > git config --get commit.template [47ms]
+2026-01-11 21:47:40.091 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [201ms]
+2026-01-11 21:47:40.128 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [66ms]
+2026-01-11 21:47:40.229 [info] > git status -z -uall [215ms]
+2026-01-11 21:47:40.338 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [71ms]
+2026-01-11 21:47:40.379 [info] > git config --get commit.template [42ms]
+2026-01-11 21:47:40.393 [info] > git config --get --local branch.main.vscode-merge-base [23ms]
+2026-01-11 21:47:40.394 [warning] [Git][config] git config failed: Failed to execute git
+2026-01-11 21:47:40.439 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-11 21:47:40.446 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-01-11 21:47:40.466 [info] > git status -z -uall [13ms]
+2026-01-11 21:47:40.469 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-11 21:47:40.580 [info] > git reflog main --grep-reflog=branch: Created from *. [164ms]
+2026-01-11 21:47:44.906 [info] > git check-ignore -v -z --stdin [8ms]
+2026-01-11 21:47:45.802 [info] > git check-ignore -v -z --stdin [32ms]
+2026-01-11 21:47:47.431 [info] > git show --textconv :index.html [477ms]
+2026-01-11 21:47:47.442 [info] > git ls-files --stage -- index.html [402ms]
+2026-01-11 21:47:47.614 [info] > git cat-file -s f3b0bd8a58e206a3a9dca853f3b7a6f9ba943354 [45ms]
+2026-01-11 21:47:49.685 [info] > git blame --root --incremental dc70a6afdccf3c27a148190590ba4301166c2d9f -- index.html [173ms]

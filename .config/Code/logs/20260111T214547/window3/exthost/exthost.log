@@ -1,0 +1,21 @@
+2026-01-11 21:46:45.755 [info] Extension host with pid 3907 started
+2026-01-11 21:46:50.294 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-11 21:46:51.710 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-11 21:46:51.949 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-11 21:46:52.181 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-11 21:46:53.572 [info] Eager extensions activated
+2026-01-11 21:46:53.586 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:46:53.597 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:46:53.670 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:46:54.669 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:46:55.129 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:46:55.762 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2026-01-11 21:47:49.718 [error] FetchError: request to https://configs.gitkraken.dev/gitlens/product.json failed, reason: 
+	at ClientRequest.<anonymous> (/home/verne/.vscode/extensions/eamodio.gitlens-17.8.1/dist/gitlens.js:15:35152)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)

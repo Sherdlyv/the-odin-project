@@ -1,0 +1,20 @@
+2026-01-11 21:45:57.138 [info] update#setState idle
+2026-01-11 21:46:18.103 [error] vscode-file: Refused to load resource /snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff)
+2026-01-11 21:46:19.882 [info] update#setState checking for updates
+2026-01-11 21:46:20.031 [info] update#setState idle
+2026-01-11 21:46:47.653 [error] vscode-file: Refused to load resource /snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff)
+2026-01-11 21:46:56.920 [error] vscode-file: Refused to load resource /snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/snap/code/217/usr/share/code/resources/app/extensions/theme-seti/icons/seti.woff)
+2026-01-11 21:50:34.636 [error] CodeWindow: detected unresponsive
+2026-01-11 21:50:57.963 [error] CodeWindow: recovered from unresponsive
+2026-01-11 21:51:18.487 [info] Extension host with pid 3988 exited with code: 0, signal: unknown.
+2026-01-11 21:51:20.147 [error] Extension host with pid 3988 still exists, forcefully killing it...
+2026-01-11 21:51:32.891 [warning] No ptyHost heartbeat after 6 seconds
+2026-01-11 21:51:45.261 [info] Extension host with pid 3908 exited with code: 0, signal: unknown.
+2026-01-11 21:51:46.261 [error] Extension host with pid 3908 still exists, forcefully killing it...
+2026-01-11 21:54:02.036 [error] [DialogMainService]: file open dialog is already or will be showing for the window with the same configuration
+2026-01-11 21:54:04.727 [info] Extension host with pid 4592 exited with code: 0, signal: unknown.
+2026-01-11 21:54:05.728 [error] Extension host with pid 4592 still exists, forcefully killing it...
+2026-01-13 19:58:47.505 [info] update#setState checking for updates
+2026-01-13 19:58:48.264 [info] update#setState idle
+2026-01-13 20:42:39.962 [info] Extension host with pid 4786 exited with code: 0, signal: unknown.
+2026-01-13 20:42:41.051 [error] Extension host with pid 4786 still exists, forcefully killing it...

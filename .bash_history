@@ -100,3 +100,7 @@ wget --help code-latest.deb 'https://code.visualstudio.com/sha/download?build=st
 sudo apt install ./code-latest.deb
 clear
 [200~verne@verne-VirtualBox:~$ 
+sudo apt install build-essential dkms linux-headers-$(uname -r)
+sudo mount /dev/cdrom /mnt
+sudo /mnt/VBoxLinuxAdditions.run
+sudo reboot
